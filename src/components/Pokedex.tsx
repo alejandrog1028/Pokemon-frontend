@@ -113,15 +113,19 @@ export default function Pokedex() {
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
-    backgroundColor: "#0D1117",
+    backgroundColor: "#FFF7E6", // warm cream (happy base)
   },
+
   container: {
     flex: 1,
     paddingBottom: 16,
+    backgroundColor: "#FFF7E6",
   },
+
   listArea: {
     flex: 1,
   },
+
   stateContainer: {
     flex: 1,
     alignItems: "center",
@@ -129,20 +133,23 @@ const styles = StyleSheet.create({
     paddingHorizontal: 24,
     gap: 12,
   },
+
   stateText: {
-    color: "rgba(255,255,255,0.6)",
+    color: "#FF4D6D",
     fontSize: 15,
-    fontWeight: "600",
+    fontWeight: "800",
     textAlign: "center",
   },
+
   errorText: {
-    color: "#FF5722",
+    color: "#FF006E",
     fontSize: 15,
-    fontWeight: "700",
+    fontWeight: "900",
     textAlign: "center",
   },
+
   hintText: {
-    color: "rgba(255,255,255,0.4)",
+    color: "#8338EC",
     fontSize: 13,
     textAlign: "center",
     lineHeight: 18,

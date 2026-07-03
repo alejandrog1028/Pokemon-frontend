@@ -69,67 +69,84 @@ export default function PokemonControls({
 
 const styles = StyleSheet.create({
   container: {
-    gap: 12,
-    paddingTop: 4,
+    gap: 14,
+    paddingTop: 6,
     paddingHorizontal: 24,
+    backgroundColor: "#FFF7E6",
   },
+
   dots: {
     flexDirection: "row",
     justifyContent: "center",
     gap: 8,
   },
+
   dot: {
-    width: 8,
-    height: 8,
-    borderRadius: 4,
-    backgroundColor: "rgba(255,255,255,0.2)",
+    width: 10,
+    height: 10,
+    borderRadius: 999,
+    backgroundColor: "#FFBE0B", // bright yellow base
+    opacity: 0.4,
+    borderWidth: 2,
+    borderColor: "#000",
   },
+
   dotActive: {
-    width: 24,
-    backgroundColor: "#FFFFFF",
+    width: 28,
+    backgroundColor: "#FF006E", // neon pink active
+    opacity: 1,
+    borderColor: "#000",
   },
+
   buttons: {
     flexDirection: "row",
     alignItems: "stretch",
-    gap: 10,
+    gap: 12,
   },
+
   button: {
     flex: 1,
-    minHeight: 48,
-    backgroundColor: "#1C2128",
-    borderRadius: 12,
-    borderWidth: 1,
-    borderColor: "rgba(255,255,255,0.1)",
+    minHeight: 52,
+    backgroundColor: "#3A0CA3", // bold purple
+    borderRadius: 14,
+    borderWidth: 3,
+    borderColor: "#000",
     alignItems: "center",
     justifyContent: "center",
     paddingHorizontal: 12,
   },
+
   buttonDisabled: {
     opacity: 0.3,
   },
+
   buttonPressed: {
-    backgroundColor: "#2D333B",
-    transform: [{ scale: 0.98 }],
+    backgroundColor: "#7209B7", // brighter purple on press
+    transform: [{ scale: 0.97 }],
   },
+
   buttonText: {
-    color: "#FFFFFF",
+    color: "#FFF",
     fontSize: 15,
-    fontWeight: "700",
+    fontWeight: "900",
+    letterSpacing: 0.5,
   },
+
   counter: {
-    minWidth: 72,
-    minHeight: 48,
-    backgroundColor: "#1C2128",
-    borderRadius: 12,
-    borderWidth: 1,
-    borderColor: "rgba(255,255,255,0.1)",
+    minWidth: 80,
+    minHeight: 52,
+    backgroundColor: "#FFBE0B", // yellow center counter
+    borderRadius: 14,
+    borderWidth: 3,
+    borderColor: "#000",
     alignItems: "center",
     justifyContent: "center",
     paddingHorizontal: 12,
   },
+
   counterText: {
-    color: "rgba(255,255,255,0.6)",
+    color: "#000",
     fontSize: 14,
-    fontWeight: "700",
+    fontWeight: "900",
   },
 });
